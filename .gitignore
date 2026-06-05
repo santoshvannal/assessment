@@ -1,0 +1,4 @@
+node_modules/
+.env
+encrypted-records.json
+jumbo.json
